@@ -224,6 +224,11 @@
   @media (max-width:600px){
     #orch .pipe{flex-direction:column;gap:4px}
     #orch .ln{width:2px;height:10px;flex:0 0 10px}
+    /* スマホでは図の文字が縮小されて読めないため、見出しを拡大し補足は非表示 */
+    #orch svg text[font-size="16"]{font-size:19px}
+    #orch svg text[font-size="14"]{font-size:17px}
+    #orch svg text[font-size="12"],#orch svg text[font-size="11.5"]{display:none}
+    #orch svg g[font-size="12.5"] text{font-size:16px}
   }
   @media (max-width:900px){
     .shell{grid-template-columns:1fr;gap:20px}
