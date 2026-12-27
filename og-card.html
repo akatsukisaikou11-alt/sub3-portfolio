@@ -34,9 +34,8 @@
   .sub2 b{color:#fff;font-weight:800}
 
   /* big watermark */
-  .mark{position:absolute;right:54px;top:40px;font-size:230px;font-weight:800;
-    color:transparent;-webkit-text-stroke:2px rgba(45,212,191,.18);letter-spacing:.02em;
-    line-height:1;transform:rotate(-90deg);transform-origin:right top;white-space:nowrap;opacity:.9}
+  .mark{position:absolute;right:52px;top:0;height:630px;width:170px;display:flex;align-items:center;justify-content:center;opacity:.9}
+  .mark span{display:block;white-space:nowrap;font-size:150px;font-weight:800;line-height:1;letter-spacing:.02em;color:transparent;-webkit-text-stroke:2px rgba(45,212,191,.18);transform:rotate(-90deg)}
 
   .spacer{flex:1}
   .goal{display:flex;align-items:stretch;gap:14px;margin-bottom:30px}
@@ -56,7 +55,7 @@
 </style>
 </head>
 <body>
-  <div class="mark">SUB&nbsp;3</div>
+  <div class="mark"><span>SUB&nbsp;3</span></div>
   <div class="frame"></div>
   <div class="wrap">
     <div class="eyebrow">AI Agent 活用実践 ・ Portfolio</div>
